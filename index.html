@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Giảng Tương Tác: IELTS Writing Task 1 - Pie Chart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+            position: relative;
+            overflow-x: hidden;
+        }
+        .lesson-container {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem;
+            width: 100%;
+            max-width: 900px;
+            margin-top: 20px;
+            z-index: 10;
+        }
+        .slide-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        .slide-content {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+        }
+        .interactive-section textarea {
+            width: 100%;
+            min-height: 100px;
+            padding: 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.75rem;
+            font-size: 1rem;
+            resize: vertical;
+            transition: all 0.2s ease;
+        }
+        .interactive-section textarea:focus {
+            outline: none;
+            border-color: #4299e1;
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.5);
+        }
+        .correct-answer-box {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 0.75rem;
+            margin-top: 1rem;
+            font-weight: 600;
+            line-height: 1.5;
+            display: none;
+        }
+        .button {
+            padding: 0.8rem 1.5rem;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .button:hover:enabled {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        .button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        .submit-button {
+            background-color: #2563eb;
+            color: white;
+        }
+        .final-message {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2d3748;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .restart-button {
+            background-color: #f6ad55;
+            color: white;
+            margin-top: 1rem;
+        }
+        .restart-button:hover:enabled {
+            background-color: #ed8936;
+        }
+    </style>
+</head>
+<body>
+    <div class="lesson-container">
+        <h1 class="text-3xl font-extrabold text-center text-gray-800 mb-6">Bài Giảng Tương Tác: IELTS Writing Task 1 - Pie Chart</h1>
+
+        <div id="lesson-slides">
+            <div id="slide-0" class="lesson-slide">
+                <h2 class="slide-title">Slide 1: Tổng quan về Pie Chart</h2>
+                <p class="slide-content">Chào mừng bạn đến với bài giảng tương tác về **Pie Chart** trong IELTS Writing Task 1. Dạng bài này yêu cầu bạn phân tích các tỷ lệ phần trăm và so sánh chúng.</p>
+                <p class="slide-content">Mục tiêu của chúng ta là học cách viết một bài mô tả Pie Chart một cách hiệu quả và logic.</p>
+            </div>
+
+            <div id="slide-1" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 2: Lỗi thường mắc phải</h2>
+                <p class="slide-content">Một số lỗi phổ biến khi viết về Pie Chart là:</p>
+                <ul class="list-disc list-inside space-y-2 mb-4 text-gray-700">
+                    <li>**Không so sánh:** Chỉ liệt kê số liệu mà không có sự so sánh giữa các lát cắt (sectors).</li>
+                    <li>**Dùng sai từ vựng:** Sử dụng từ vựng chỉ xu hướng (tăng/giảm) thay vì từ vựng chỉ tỷ lệ (chiếm phần trăm, chiếm phần lớn).</li>
+                    <li>**Không nhóm dữ liệu:** Miêu tả từng lát cắt một cách riêng lẻ, khiến bài viết rời rạc.</li>
+                </ul>
+                <p class="slide-content font-bold">Hãy nhớ rằng: Pie Chart thể hiện **tỷ lệ**, không phải **xu hướng**.</p>
+            </div>
+
+            <div id="slide-2" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 3: Cách viết Mở bài (Introduction)</h2>
+                <p class="slide-content">Mở bài Pie Chart chỉ cần paraphrase lại câu hỏi. Hãy sử dụng từ đồng nghĩa để diễn đạt lại nội dung. Ví dụ: **"The chart shows..."** có thể thành **"The chart illustrates..."** hoặc **"The chart provides data on..."**.</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi gốc: The pie charts show the spending of an average household on different items in 1990 and 2010. </p>
+                    <p class="font-semibold text-blue-800 mb-4">Hãy viết câu mở bài của bạn:</p>
+                    <textarea id="q1-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="1">Nộp bài</button>
+                    <div id="q1-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The pie charts illustrate the proportion of household expenditure on various categories in 1990 and 2010.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-3" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 4: Cách chia dữ liệu thành 2 đoạn (Body Paragraphs)</h2>
+                <p class="slide-content">Mục tiêu của Pie Chart là so sánh. Hãy nhóm các lát cắt có liên quan vào cùng một đoạn. Ví dụ, nhóm các phần lớn nhất (major categories) vào một đoạn và các phần nhỏ còn lại (minor categories) vào đoạn khác.</p>
+                <p class="slide-content">**Gợi ý:**
+                <ul class="list-disc list-inside space-y-2 mb-4 text-gray-700">
+                    <li>**Body 1:** Miêu tả những lát cắt lớn nhất hoặc có sự thay đổi lớn nhất.</li>
+                    <li>**Body 2:** Miêu tả những lát cắt nhỏ hơn, hoặc so sánh những phần còn lại.</li>
+                </ul>
+                </p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Gợi ý: Một Pie Chart có 5 lát cắt (35%, 30%, 15%, 10%, 10%). Bạn sẽ nhóm dữ liệu như thế nào?</p>
+                    <textarea id="q2-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="2">Nộp bài</button>
+                    <div id="q2-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Gợi ý phân chia:</p>
+                        <p>Body 1: Miêu tả hai phần lớn nhất (35% và 30%).</p>
+                        <p>Body 2: Miêu tả ba phần còn lại (15%, 10%, 10%) và so sánh chúng với nhau.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-4" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 5: Từ vựng quan trọng</h2>
+                <p class="slide-content">Hãy sử dụng các cụm từ sau để miêu tả tỷ lệ một cách chính xác và đa dạng:</p>
+                <ul class="list-disc list-inside space-y-2 mb-4 text-gray-700">
+                    <li>**chiếm phần lớn:** *account for the largest proportion*, *dominate the chart*, *constitute the majority*.</li>
+                    <li>**chiếm một phần:** *make up a quarter of*, *represent a minority*, *stand at*.</li>
+                    <li>**nhỏ nhất:** *the smallest share*, *the least significant percentage*.</li>
+                </ul>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Yêu cầu: Viết một câu sử dụng từ "account for" để miêu tả: "Chi tiêu cho thực phẩm chiếm 30% tổng chi tiêu."</p>
+                    <textarea id="q3-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="3">Nộp bài</button>
+                    <div id="q3-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Spending on food accounted for 30% of the total expenditure.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-5" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 6: Luyện viết câu ghép</h2>
+                <p class="slide-content">Câu ghép (Compound Sentence) giúp bài viết của bạn mượt mà hơn. Hãy nối hai mệnh đề độc lập bằng một liên từ (ví dụ: *and, but, while, whereas*).</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Yêu cầu: Ghép hai câu sau: "Food spending was 40%." và "Housing spending was 20%."</p>
+                    <textarea id="q4-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="4">Nộp bài</button>
+                    <div id="q4-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Food spending was 40%, while housing spending stood at 20%.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-6" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 7: Luyện viết câu phức</h2>
+                <p class="slide-content">Câu phức (Complex Sentence) thể hiện sự so sánh, đối chiếu. Hãy sử dụng các liên từ phụ thuộc như *Although, Even though, In contrast to*...</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Yêu cầu: Viết một câu phức sử dụng "Although" để so sánh: "Giải trí có tỷ lệ nhỏ nhất, nhưng chi tiêu cho nó lại tăng lên."</p>
+                    <textarea id="q5-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="5">Nộp bài</button>
+                    <div id="q5-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Although entertainment made up the smallest percentage, the spending on it increased.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-7" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 8: Luyện tập tổng hợp</h2>
+                <p class="slide-content">Hãy viết một câu mô tả chung cho biểu đồ sau: Pie chart về lý do đi du lịch: Relax (40%), Family (30%), Adventure (20%), Business (10%).</p>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Yêu cầu: Viết một câu Overview cho biểu đồ trên.</p>
+                    <textarea id="q6-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="6">Nộp bài</button>
+                    <div id="q6-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Overall, relaxation was the most significant reason for travel, while business trips accounted for the least proportion.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="final-screen" class="lesson-slide hidden">
+                <h2 class="slide-title">Hoàn Thành Bài Giảng!</h2>
+                <p class="final-message">🎉 Chúc mừng! Bạn đã hoàn thành các bài luyện tập Pie Chart cơ bản.</p>
+                <button id="restart-lesson-button" class="button restart-button w-full mt-8">Học Lại Bài Giảng</button>
+            </div>
+        </div>
+
+        <div class="flex justify-between items-center mt-8">
+            <button id="prev-slide-button" class="button lesson-nav-button" disabled>Slide Trước</button>
+            <span id="slide-indicator" class="text-lg font-semibold text-gray-700">Slide 1 / 9</span>
+            <button id="next-slide-button" class="button lesson-nav-button">Slide Tiếp Theo</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.lesson-slide');
+        const prevButton = document.getElementById('prev-slide-button');
+        const nextButton = document.getElementById('next-slide-button');
+        const slideIndicator = document.getElementById('slide-indicator');
+        const restartLessonButton = document.getElementById('restart-lesson-button');
+        const totalLessonSlides = slides.length - 1;
+        
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.add('hidden');
+                if (i === index) {
+                    slide.classList.remove('hidden');
+                }
+            });
+
+            prevButton.disabled = (index === 0);
+            
+            if (index < totalLessonSlides) {
+                nextButton.classList.remove('hidden');
+            } else {
+                nextButton.classList.add('hidden');
+            }
+
+            if (index < totalLessonSlides) {
+                slideIndicator.textContent = `Slide ${index + 1} / ${totalLessonSlides}`;
+            } else {
+                slideIndicator.textContent = `Hoàn thành!`;
+            }
+        }
+
+        prevButton.addEventListener('click', () => {
+            if (currentSlideIndex > 0) {
+                currentSlideIndex--;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        nextButton.addEventListener('click', () => {
+            if (currentSlideIndex < totalLessonSlides) {
+                currentSlideIndex++;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        restartLessonButton.addEventListener('click', () => {
+            currentSlideIndex = 0;
+            showSlide(currentSlideIndex);
+            document.querySelectorAll('textarea').forEach(textarea => {
+                textarea.value = '';
+                textarea.disabled = false;
+            });
+            document.querySelectorAll('.submit-button').forEach(button => {
+                button.disabled = false;
+            });
+            document.querySelectorAll('.correct-answer-box').forEach(answerBox => {
+                answerBox.style.display = 'none';
+            });
+        });
+
+        document.querySelectorAll('.submit-button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                const quizId = e.target.dataset.quizId;
+                const answerBox = document.getElementById(`q${quizId}-correct-answer`);
+                answerBox.style.display = 'block';
+            });
+        });
+
+        showSlide(currentSlideIndex);
+    </script>
+</body>
+</html>
